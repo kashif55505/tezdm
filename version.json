@@ -1,7 +1,7 @@
 {
-  "version": "2.7.3",
+  "version": "2.7.4",
   "url": "https://github.com/kashif55505/tezdm/raw/main/TezDM_Setup.exe",
-  "sha256": "3dbecc09639661d06468b044a3bdf039d6ac104c3171da13c992b4b6cdec3643",
-  "size": 2412025,
-  "notes": "Update button now installs by itself: no download window, no setup screens. TezDM restarts and shows that it was updated. Also: faster Google Drive downloads."
+  "sha256": "a32380453a041a11173b67cf681ae80eeb123a466ef5cdc882425f7032b5c268",
+  "size": 2411588,
+  "notes": "Smaller download windows like IDM: compact progress window (details folded) and a small Download complete box."
 }
