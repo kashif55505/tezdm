@@ -1,7 +1,7 @@
 {
-  "version": "2.7.2",
+  "version": "2.7.3",
   "url": "https://github.com/kashif55505/tezdm/raw/main/TezDM_Setup.exe",
-  "sha256": "f958e1788c470fd1ee98621081dea0371b606c426328a9477f0878b4613d22c6",
-  "size": 2408846,
-  "notes": "Google Drive downloads are faster (all parts over one HTTP/2 connection, like Chrome). Drive's virus-scan page is skipped automatically, and Drive's limit or sign-in page shows a clear message instead of being saved as the file."
+  "sha256": "3dbecc09639661d06468b044a3bdf039d6ac104c3171da13c992b4b6cdec3643",
+  "size": 2412025,
+  "notes": "Update button now installs by itself: no download window, no setup screens. TezDM restarts and shows that it was updated. Also: faster Google Drive downloads."
 }
