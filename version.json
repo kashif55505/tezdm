@@ -1,7 +1,7 @@
 {
-  "version": "2.7.0",
+  "version": "2.7.2",
   "url": "https://github.com/kashif55505/tezdm/raw/main/TezDM_Setup.exe",
-  "sha256": "9cac23470c67fa5e25f5b5f6c19d83485619981a6adb1c9d5cc4794d2a6006fd",
-  "size": 2388789,
-  "notes": "Every file type: documents, audio, video, archives, programs, images. Download button on audio players. Open works for every type (Open with list when no program is set)."
+  "sha256": "f958e1788c470fd1ee98621081dea0371b606c426328a9477f0878b4613d22c6",
+  "size": 2408846,
+  "notes": "Google Drive downloads are faster (all parts over one HTTP/2 connection, like Chrome). Drive's virus-scan page is skipped automatically, and Drive's limit or sign-in page shows a clear message instead of being saved as the file."
 }
