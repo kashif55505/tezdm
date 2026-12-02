@@ -1,7 +1,7 @@
 {
-  "version": "2.6.5",
+  "version": "2.6.6",
   "url": "https://github.com/kashif55505/tezdm/raw/main/TezDM_Setup.exe",
-  "sha256": "2c84fd5e6dbff06f90dfda467d82f959bace175941fdc6ba44aaef8a8579b115",
-  "size": 2384111,
-  "notes": "Open works for downloaded videos (names in any language); Open now says when a file is missing."
+  "sha256": "377b230fc38019cb7f8570e2e96e6f45eb2949960c16b250038c3643bc9c15e1",
+  "size": 2384830,
+  "notes": "Open starts downloaded programs (.exe) and installers; clear messages when something cannot be opened. Every release is now tested end to end on Windows."
 }
