@@ -1,7 +1,7 @@
 {
-  "version": "2.6.6",
+  "version": "2.7.0",
   "url": "https://github.com/kashif55505/tezdm/raw/main/TezDM_Setup.exe",
-  "sha256": "377b230fc38019cb7f8570e2e96e6f45eb2949960c16b250038c3643bc9c15e1",
-  "size": 2384830,
-  "notes": "Open starts downloaded programs (.exe) and installers; clear messages when something cannot be opened. Every release is now tested end to end on Windows."
+  "sha256": "9cac23470c67fa5e25f5b5f6c19d83485619981a6adb1c9d5cc4794d2a6006fd",
+  "size": 2388789,
+  "notes": "Every file type: documents, audio, video, archives, programs, images. Download button on audio players. Open works for every type (Open with list when no program is set)."
 }
