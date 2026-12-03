@@ -1,7 +1,7 @@
 {
-  "version": "2.7.5",
+  "version": "2.7.7",
   "url": "https://github.com/kashif55505/tezdm/raw/main/TezDM_Setup.exe",
-  "sha256": "c87db90216f2fc6968e70af2ea2cda36990d02e3cdf25d43f78a2581d2c0f5ed",
-  "size": 2412652,
-  "notes": "New IDM-style Download complete window: file icon, name and size, Address and Saved as, Open / Open with / Open folder / Close, and Don't show this again."
+  "sha256": "5d89521811e48d704f721f2577cebd5a6e66b5c0b9b91828c32155b7138ecdd7",
+  "size": 2451302,
+  "notes": "Sharp setup on scaled screens with new TezDM artwork, sharper icons, every window opens at its proper size, compact Download File Info window."
 }
