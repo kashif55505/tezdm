@@ -1,7 +1,7 @@
 {
-  "version": "2.8.0",
+  "version": "2.8.1",
   "url": "https://github.com/kashif55505/tezdm/raw/main/TezDM_Setup.exe",
-  "sha256": "593f7203df23dd9f9b0017e305443fd5dcacd3d34da301e4eb34c6beffd3ac4e",
-  "size": 2464180,
-  "notes": "Full speed with a VPN on: TezDM uses the VPN/proxy only for sites that need it, everything else downloads over the normal internet."
+  "sha256": "ed1b96503be8df6ec7a7812016801ac236657f7bc91d97cb7496f25d9d234b55",
+  "size": 2464204,
+  "notes": "After an update only one TezDM window stays open."
 }
