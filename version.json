@@ -1,7 +1,7 @@
 {
-  "version": "2.7.9",
+  "version": "2.8.0",
   "url": "https://github.com/kashif55505/tezdm/raw/main/TezDM_Setup.exe",
-  "sha256": "29eca0d58e95cacbfa365b7ff74d1e5c4a5a90b3e5d27265b6c6c4c1f8a38870",
-  "size": 2462452,
-  "notes": "TezDM now uses the Windows proxy setting (and proxy setup scripts) like Chrome and IDM, so links that only open through a proxy download in TezDM too."
+  "sha256": "593f7203df23dd9f9b0017e305443fd5dcacd3d34da301e4eb34c6beffd3ac4e",
+  "size": 2464180,
+  "notes": "Full speed with a VPN on: TezDM uses the VPN/proxy only for sites that need it, everything else downloads over the normal internet."
 }
