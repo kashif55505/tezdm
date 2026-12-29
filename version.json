@@ -1,7 +1,7 @@
 {
-  "version": "2.7.7",
+  "version": "2.7.8",
   "url": "https://github.com/kashif55505/tezdm/raw/main/TezDM_Setup.exe",
-  "sha256": "5d89521811e48d704f721f2577cebd5a6e66b5c0b9b91828c32155b7138ecdd7",
-  "size": 2451302,
-  "notes": "Sharp setup on scaled screens with new TezDM artwork, sharper icons, every window opens at its proper size, compact Download File Info window."
+  "sha256": "ba3046363618800c5b1af6b086ab5f1da7006be077dd444957d31aa185467f39",
+  "size": 2454078,
+  "notes": "Downloads TezDM can't get (sign-in only, expired links, sites that send a web page) now continue in Chrome instead of failing. Generated files (PDF challans, reports) from sites that refuse partial downloads now download."
 }
