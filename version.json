@@ -1,7 +1,7 @@
 {
-  "version": "2.7.8",
+  "version": "2.7.9",
   "url": "https://github.com/kashif55505/tezdm/raw/main/TezDM_Setup.exe",
-  "sha256": "ba3046363618800c5b1af6b086ab5f1da7006be077dd444957d31aa185467f39",
-  "size": 2454078,
-  "notes": "Downloads TezDM can't get (sign-in only, expired links, sites that send a web page) now continue in Chrome instead of failing. Generated files (PDF challans, reports) from sites that refuse partial downloads now download."
+  "sha256": "29eca0d58e95cacbfa365b7ff74d1e5c4a5a90b3e5d27265b6c6c4c1f8a38870",
+  "size": 2462452,
+  "notes": "TezDM now uses the Windows proxy setting (and proxy setup scripts) like Chrome and IDM, so links that only open through a proxy download in TezDM too."
 }
